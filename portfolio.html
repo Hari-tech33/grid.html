@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+        .hero {
+            background-color: #f8f9fa;
+            padding: 100px 0;
+        }
+        .section-padding {
+            padding: 80px 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-warning text-dark bg-warning fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">My Portofolio Website</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero text-center">
+    <div class="container">
+        <h1 class="fw-bold">Hi, I'm Hari 👋</h1>
+        <p class="lead mt-3">
+            Fresher Software Developer | Learning Web Development
+        </p>
+        <a href="#contact" class="btn btn-warning mt-4">Contact Me</a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section-padding">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-4">About Me</h2>
+        <p class="text-center text-muted">
+            I am a fresher software student with basic knowledge in HTML, CSS, and Bootstrap.
+            I love learning new technologies and building simple web projects.
+        </p>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="section-padding bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Skills</h2>
+
+        <div class="row text-center">
+            <div class="col-md-3 mb-3">
+                <div class="card p-3 shadow-sm">
+                    <h5>HTML</h5>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <div class="card p-3 shadow-sm">
+                    <h5>CSS</h5>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <div class="card p-3 shadow-sm">
+                    <h5>Bootstrap</h5>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <div class="card p-3 shadow-sm">
+                    <h5>Basic JavaScript</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="section-padding">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Projects</h2>
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Portfolio Website</h5>
+                        <p class="card-text">
+                             Personal portfolio made using HTML and Bootstrap.
+                            <p>
+                            <button class="btn btn-sm btn-warning mt-2">View Project</button>
+                            </p>
+            
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Calculator App</h5>
+                        <p class="card-text">
+                            A basic calculator using HTML, CSS, and JavaScript.
+                            <p><button class="btn btn-sm btn-warning mt-2">View Project</button></p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">To-Do List</h5>
+                        <p class="card-text">
+                            A simple to-do list for daily tasks.
+                           <p> <button class="btn btn-sm btn-warning mt-2">View Project</button></p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section-padding bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-4">Contact Me</h2>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form>
+                    <input type="text" class="form-control mb-3" placeholder="Your Name">
+                    <input type="email" class="form-control mb-3" placeholder="Your Email">
+                    <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+                    <button class="btn btn-warning w-100">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-warning text-dark text-center py-3">
+    <p class="mb-0">© 2026 Hari | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
